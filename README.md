@@ -1,18 +1,40 @@
-## Getting Started
+<div align="center">
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+# LeetCode Repository
 
-## Folder Structure
+**Repositório pessoal para praticar Java e desenvolver habilidades de resolução de problemas.**
 
-The workspace contains two folders by default, where:
+[![Java](https://img.shields.io/badge/Language-Java-orange?logo=openjdk)](https://www.java.com/)
+[![LeetCode](https://img.shields.io/badge/Platform-LeetCode-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/)
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+[Português](#português) · [English](#english)
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+</div>
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+---
 
-## Dependency Management
+## Português
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+### Sobre
+
+Este repositório serve como um espaço de prática e evolução em **Java**, utilizando desafios de programação da plataforma **[LeetCode](https://leetcode.com/)**.
+
+O objetivo é aprimorar o raciocínio lógico, fortalecer os fundamentos da linguagem e desenvolver habilidades de resolução de problemas. Também funciona como um registro da minha evolução nos estudos, reunindo implementações que podem ser revisitadas, revisadas e melhoradas ao longo do tempo.
+
+### Tecnologia principal
+
+- **Java**
+
+---
+
+## English
+
+### About
+
+This repository is a personal space for practicing and improving **Java** through coding challenges from **[LeetCode](https://leetcode.com/)**.
+
+Its purpose is to improve logical thinking, strengthen Java fundamentals, and develop problem-solving skills. It also serves as a record of my learning progress, keeping implementations that can be revisited, reviewed, and improved over time.
+
+### Main technology
+
+- **Java**
